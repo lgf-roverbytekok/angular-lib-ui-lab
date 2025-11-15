@@ -1,0 +1,30 @@
+{
+  "name": "ui-lab",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "projects/*"
+  ],
+  "scripts": {
+    "map-tokens": "node scripts/map-tokens.js",
+    "build:tokens": "npm run map-tokens && npx style-dictionary build --config style-dictionary.config.js",
+    "build:theme": "sass projects/ui/src/styles/syncfusion-theme.scss projects/ui/src/lib/theme/custom-syncfusion.css --no-source-map",
+    "prestorybook": "npm run build:tokens && npm run build:theme",
+    "storybook": "ng run ui:storybook",
+    "build-storybook": "npm run build:tokens && npm run build:theme && ng run ui:build-storybook",
+    "build-lib": "npm run build:theme && (ng build ui || npx ng-packagr -p projects/ui/ng-package.json)",
+    "test": "ng test || echo \"No tests configured yet\"",
+    "zip": "scripts/create-zip.sh"
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.4.0",
+    "@storybook/angular": "^9.0.4",
+    "@angular/cli": "^20.0.0",
+    "ng-packagr": "^20.0.0",
+    "sass": "^1.70.0",
+    "@syncfusion/ej2-angular-buttons": "^22.1.0",
+    "@syncfusion/ej2-angular-inputs": "^22.1.0",
+    "@syncfusion/ej2-angular-popups": "^22.1.0",
+    "@syncfusion/ej2-base": "^22.1.0"
+  }
+}

@@ -1,0 +1,33 @@
+name: Publish Package
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          registry-url: 'http://localhost:4873/'
+
+      - name: Install
+        run: npm ci
+
+      - name: Build tokens and library
+        run: npm run build:tokens && npm run build-lib
+
+      - name: Publish to Verdaccio (or GitHub Packages)
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --registry ${REGISTRY_URL:-http://localhost:4873/}

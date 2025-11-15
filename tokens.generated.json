@@ -1,0 +1,134 @@
+{
+  "color": {
+    "palette": {
+      "blue": {
+        "50": { "value": "#f0f7ff" },
+        "100": { "value": "#d9eeff" },
+        "200": { "value": "#b1dbff" },
+        "300": { "value": "#79c2ff" },
+        "400": { "value": "#4daeff" },
+        "500": { "value": "#0055ff" },
+        "600": { "value": "#0047e6" },
+        "700": { "value": "#0036b3" },
+        "800": { "value": "#00297f" },
+        "900": { "value": "#001843" }
+      },
+      "purple": {
+        "100": { "value": "#f3e9ff" },
+        "300": { "value": "#caa1ff" },
+        "500": { "value": "#7a4fff" }
+      },
+      "green": {
+        "400": { "value": "#34d399" },
+        "600": { "value": "#059669" }
+      },
+      "red": {
+        "500": { "value": "#ef4444" },
+        "600": { "value": "#dc2626" }
+      },
+      "orange": {
+        "400": { "value": "#fb923c" },
+        "500": { "value": "#f97316" }
+      },
+      "neutral": {
+        "0": { "value": "#ffffff" },
+        "50": { "value": "#f9fafb" },
+        "100": { "value": "#f3f4f6" },
+        "200": { "value": "#e5e7eb" },
+        "300": { "value": "#d1d5db" },
+        "400": { "value": "#9ca3af" },
+        "500": { "value": "#6b7280" },
+        "600": { "value": "#4b5563" },
+        "700": { "value": "#374151" },
+        "800": { "value": "#1f2937" },
+        "900": { "value": "#111827" }
+      }
+    },
+    "brand": {
+      "primary": { "value": "{color.palette.blue.500.value}" },
+      "primary-variant": { "value": "{color.palette.blue.400.value}" },
+      "secondary": { "value": "{color.palette.purple.500.value}" }
+    },
+    "background": {
+      "page": { "value": "{color.palette.neutral.0.value}" },
+      "surface": { "value": "{color.palette.neutral.50.value}" }
+    },
+    "text": {
+      "primary": { "value": "{color.palette.neutral.900.value}" },
+      "secondary": { "value": "{color.palette.neutral.600.value}" }
+    },
+    "border": {
+      "default": { "value": "{color.palette.neutral.200.value}" }
+    },
+    "success": { "value": "{color.palette.green.600.value}" },
+    "warning": { "value": "{color.palette.orange.500.value}" },
+    "danger": { "value": "{color.palette.red.600.value}" }
+  },
+  "typography": {
+    "font": {
+      "family": {
+        "base": { "value": "'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial" },
+        "mono": { "value": "'Roboto Mono', monospace" }
+      },
+      "size": {
+        "xs": { "value": "12px" },
+        "sm": { "value": "14px" },
+        "md": { "value": "16px" },
+        "lg": { "value": "20px" },
+        "xl": { "value": "24px" }
+      },
+      "lineHeight": {
+        "sm": { "value": "18px" },
+        "md": { "value": "24px" },
+        "lg": { "value": "28px" }
+      },
+      "weight": {
+        "regular": { "value": "400" },
+        "medium": { "value": "500" },
+        "bold": { "value": "700" }
+      }
+    }
+  },
+  "spacing": {
+    "xs": { "value": "4px" },
+    "sm": { "value": "8px" },
+    "md": { "value": "16px" },
+    "lg": { "value": "24px" },
+    "xl": { "value": "32px" }
+  },
+  "radius": {
+    "sm": { "value": "4px" },
+    "md": { "value": "8px" },
+    "lg": { "value": "12px" }
+  },
+  "shadow": {
+    "sm": { "value": "0 1px 2px rgba(16,24,40,0.04)" },
+    "md": { "value": "0 4px 8px rgba(16,24,40,0.08)" },
+    "lg": { "value": "0 10px 20px rgba(16,24,40,0.12)" }
+  },
+  "border": {
+    "width": {
+      "hairline": { "value": "1px" },
+      "thin": { "value": "2px" }
+    }
+  },
+  "zindex": {
+    "header": { "value": "1000" },
+    "modal": { "value": "2000" },
+    "tooltip": { "value": "3000" }
+  },
+  "opacity": {
+    "muted": { "value": "0.6" },
+    "disabled": { "value": "0.4" }
+  },
+  "motion": {
+    "duration": {
+      "fast": { "value": "120ms" },
+      "normal": { "value": "200ms" },
+      "slow": { "value": "350ms" }
+    },
+    "easing": {
+      "standard": { "value": "cubic-bezier(0.2, 0, 0, 1)" }
+    }
+  }
+}

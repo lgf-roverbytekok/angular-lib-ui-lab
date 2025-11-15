@@ -1,0 +1,24 @@
+// syncfusion-theme.scss
+// Build-time integration: uses Style Dictionary's generated SCSS variables
+// Make sure style-dictionary generates _variables.scss at projects/ui/src/lib/theme/tokens/_variables.scss
+
+@import '../lib/theme/tokens/_variables.scss';
+
+// Import Syncfusion base CSS via node_modules (compiled to CSS by sass importer on build)
+@import '~@syncfusion/ej2-base/styles/material.css';
+@import '~@syncfusion/ej2-buttons/styles/material.css';
+@import '~@syncfusion/ej2-inputs/styles/material.css';
+@import '~@syncfusion/ej2-popups/styles/material.css';
+
+// Map SD values to CSS variables used in overrides
+:root {
+  --sf-brand-primary: #{if(global-variable-exists('$color_brand_primary_value'), $color_brand_primary_value, '#0055ff')};
+  --sf-background-surface: #{if(global-variable-exists('$color_background_surface_value'), $color_background_surface_value, '#f9fafb')};
+  --sf-border-default: #{if(global-variable-exists('$color_border_default_value'), $color_border_default_value, '#e5e7eb')};
+}
+
+.e-btn.e-primary {
+  background-color: var(--sf-brand-primary) !important;
+  border-color: var(--sf-brand-primary) !important;
+  color: var(--color-on-primary, #ffffff) !important;
+}
